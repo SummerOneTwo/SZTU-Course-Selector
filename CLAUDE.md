@@ -47,7 +47,7 @@ password = "密码"
 [[courses]]
 name = "课程显示名称"
 kcid = "课程ID"
-cno = "0"              # "0"=必选计划, "1"=跨年级
+cno = "0"              # "0"=本学期计划, "1"=跨年级, "2"=公选课
 jx0404id = ["教学班ID1", "教学班ID2"]  # 尝试每个直到成功
 
 [settings]
@@ -113,7 +113,7 @@ schedule_end = "22:00"
 ```json
 {
   "kcmc": "课程名称",
-  "kcid": "课程ID",
+  "jx02id": "课程ID（配置 config.toml 中的 kcid 时填此值）",
   "jx0404id": "教学班ID",
   "skls": "教师",
   "skdd": "教室",
@@ -129,5 +129,6 @@ schedule_end = "22:00"
 
 - `https://auth.sztu.edu.cn/...`: 统一认证登录
 - `https://jwxt.sztu.edu.cn/jsxsd/xsxk/xklc_list`: 批次列表（用于监控）
-- `https://jwxt.sztu.edu.cn/jsxsd/xsxkkc/bxqjhxkOper`: 选课请求（本学期）
+- `https://jwxt.sztu.edu.cn/jsxsd/xsxkkc/bxqjhxkOper`: 选课请求（本学期计划）
 - `https://jwxt.sztu.edu.cn/jsxsd/xsxkkc/knjxkOper`: 选课请求（跨年级）
+- `https://jwxt.sztu.edu.cn/jsxsd/xsxkkc/ggxxkxkOper`: 选课请求（公选课）

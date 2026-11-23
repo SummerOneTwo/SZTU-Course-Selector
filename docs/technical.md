@@ -50,11 +50,14 @@ sztu_course_selector.py
 ### 选课请求
 
 ```python
-# 必修计划 (cno=0)
+# 本学期计划 (cno=0)
 GET /jsxsd/xsxkkc/bxqjhxkOper?kcid={kcid}&cfbs=null&jx0404id={jxid}&xkzy=&trjf=
 
 # 跨年级 (cno=1)
 GET /jsxsd/xsxkkc/knjxkOper?kcid={kcid}&cfbs=null&jx0404id={jxid}&xkzy=&trjf=
+
+# 公选课 (cno=2)
+GET /jsxsd/xsxkkc/ggxxkxkOper?kcid={kcid}&cfbs=null&jx0404id={jxid}&xkzy=&trjf=
 ```
 
 响应 JSON 的 `message` 字段包含 `"选课成功"` 表示成功。
